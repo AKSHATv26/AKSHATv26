@@ -21,8 +21,8 @@ I combine software and machine-learning engineering with AI product management a
 - 🏭 **Before:** AI/ML apprentice at Global Infoventures, an NVIDIA partner. I built real-time industrial AI for compliance and safety monitoring on NVIDIA DGX.
 - 📊 **Also:** web development intern at Grapes Worldwide, building production dashboards for an agency that serves 40+ brands.
 - 🛡️ **Certified:** ISO/IEC 23894 Lead AI Risk Manager and ISO/IEC 42001 Lead Implementer.
-- ✍️ **Writing:** *The Curiosity Series*, research essays built on one method: **claim → evidence → mechanism → boundary → conclusion**.
-- 🎓 **Education:** B.Tech in Information Technology, ABES Institute of Technology (2022–2026).
+- ✍️ **Writing:** *The Curiosity Series*, thirteen research essays built on one method: **claim → evidence → mechanism → boundary → conclusion**. The newest run from Sanskrit as an engineered language to relativity and the psychology of time.
+- 🎓 **Education:** B.Tech in Information Technology, First Division, ABES Institute of Technology / AKTU (2022–2026; degree awarded August 2026).
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -45,9 +45,15 @@ I combine software and machine-learning engineering with AI product management a
 
 ## 📡 Intel files: The Curiosity Series
 
-Each essay is a short PDF you can read right here on GitHub.
+Thirteen essays and three research papers. Each is a PDF you can read right here on GitHub.
 
 <table>
+<tr>
+<td align="center" width="25%"><a href="blogs/13-the-days-crawled-the-years-vanished.pdf"><img src="assets/covers/13-the-days-crawled-the-years-vanished.png" width="150" alt="The Days Crawled. The Years Vanished."><br><b>XIII · The Days Crawled. The Years Vanished.</b></a><br><sub>Why 2020–2025 feels both endless and missing, and a time-compression index that can be proven wrong</sub></td>
+<td align="center" width="25%"><a href="blogs/12-the-frequency-of-time.pdf"><img src="assets/covers/12-the-frequency-of-time.png" width="150" alt="The Frequency of Time"><br><b>XII · The Frequency of Time</b></a><br><sub>From two clocks to relativity, gravity and one open question</sub></td>
+<td align="center" width="25%"><a href="blogs/11-sanskrit-engineering.pdf"><img src="assets/covers/11-sanskrit-engineering.png" width="150" alt="Sanskrit Engineering"><br><b>XI · Sanskrit Engineering</b></a><br><sub>48-page flagship: Pāṇini's grammar as an engineered rule system, through to AI</sub></td>
+<td align="center" width="25%"><a href="blogs/10-the-journey-of-water.pdf"><img src="assets/covers/10-the-journey-of-water.png" width="150" alt="The Journey of Water"><br><b>X · The Journey of Water</b></a><br><sub>Science, tradition and experience: nine dots, one picture (<a href="blogs/10-the-journey-of-water-long-version.pdf">long version</a>)</sub></td>
+</tr>
 <tr>
 <td align="center" width="25%"><a href="blogs/07-the-untestable-machine.pdf"><img src="assets/covers/07-the-untestable-machine.png" width="150" alt="The Untestable Machine"><br><b>VII · The Untestable Machine</b></a><br><sub>Why AI evaluation can't prove safety, and what governance has to carry instead</sub></td>
 <td align="center" width="25%"><a href="blogs/06-leslie-lamport-ordering-the-chaos.pdf"><img src="assets/covers/06-leslie-lamport-ordering-the-chaos.png" width="150" alt="Leslie Lamport"><br><b>VI · Leslie Lamport: Ordering the Chaos</b></a><br><sub>A technical profile of the work that gave distributed computing its order</sub></td>
@@ -62,13 +68,13 @@ Each essay is a short PDF you can read right here on GitHub.
 </tr>
 <tr>
 <td align="center"><a href="blogs/01-indian-origin-ceo-phenomenon.pdf"><img src="assets/covers/01-indian-origin-ceo-phenomenon.png" width="150" alt="The Indian-Origin CEO Phenomenon"><br><b>I · The Indian-Origin CEO Phenomenon</b></a><br><sub>An independent analysis of public reporting, verified to June 2026</sub></td>
-<td align="center"><a href="blogs/10-the-journey-of-water.pdf"><img src="assets/covers/10-the-journey-of-water.png" width="150" alt="The Journey of Water"><br><b>X · The Journey of Water</b></a><br><sub>Science, tradition and experience: nine dots, one picture (<a href="blogs/10-the-journey-of-water-long-version.pdf">long version</a>)</sub></td>
 <td align="center"><a href="blogs/R1-3i-atlas-interstellar-object.pdf"><img src="assets/covers/R1-3i-atlas-interstellar-object.png" width="150" alt="3I/ATLAS"><br><b>3I/ATLAS (C/2025 N1)</b></a><br><sub>A synthesis of published observations of the interstellar object</sub></td>
-<td align="center"><a href="blogs/R3-post-2020-temporal-perception-shift-isro-proposal.pdf"><img src="assets/covers/R3-post-2020-temporal-perception-shift-isro-proposal.png" width="150" alt="Temporal Perception Shift"><br><b>Research proposal to ISRO</b></a><br><sub>Post-2020 temporal perception shift: a testable Perceived Time-Compression Index</sub></td>
+<td align="center"><a href="blogs/R3-post-2020-temporal-perception-shift-isro-proposal.pdf"><img src="assets/covers/R3-post-2020-temporal-perception-shift-isro-proposal.png" width="150" alt="Temporal Perception Shift"><br><b>Research proposal to ISRO</b></a><br><sub>Post-2020 temporal perception shift: a testable Perceived Time-Compression Index (developed into Article XIII)</sub></td>
+<td align="center"><a href="blogs/R2-the-flow-of-mind-and-cosmos.pdf"><img src="assets/covers/R2-the-flow-of-mind-and-cosmos.png" width="150" alt="The Flow of Mind and Cosmos"><br><b>The Flow of Mind and Cosmos</b></a><br><sub>A symbolic framework linking cognition and cosmos</sub></td>
 </tr>
 </table>
 
-Also: [*The Flow of Mind and Cosmos*](blogs/R2-the-flow-of-mind-and-cosmos.pdf), a symbolic framework linking cognition and cosmos. The full list is in the [blogs index](blogs/README.md).
+The full list, with page counts, is in the [blogs index](blogs/README.md).
 
 ### 🎙️ Field operations: research and talks
 - **ETCA-2026, ABES Institute of Technology (Feb 2026):** presented *Digital Heritage Web App: An AI-Driven Digital Heritage Platform for Structured Knowledge and Cultural e-commerce*, built for Smart India Hackathon problem SIH25130 with a team of five.
